@@ -50,7 +50,8 @@ class View:
         )
         self.btnCercaSequenza = ft.ElevatedButton(
             text="Cerca sequenza",
-            disabled=True
+            disabled=True,
+            on_click=self._controller.handle_cercaSequenza
         )
         self._page.controls.append(
             ft.Row(
